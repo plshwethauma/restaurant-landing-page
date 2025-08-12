@@ -1,0 +1,150 @@
+/* Global Styles */
+body {
+    margin: 0;
+    font-family: "Old Standard TT", serif;
+    background-color: #F5EEC8;
+    color: #294B29;
+}
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: #294B29;
+    color: #F5EEC8;
+}
+.logo {
+    font-size: 1.8rem;
+}
+.menu-icon {
+    width: 40px;
+    height: 40px;
+}
+
+/* Hero */
+.hero img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* About */
+.about {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 40px;
+    gap: 20px;
+    align-items: center;
+}
+.about-text {
+    flex: 1;
+}
+.about-img img {
+    max-width: 100%;
+    border-radius: 8px;
+}
+
+/* Gallery */
+.gallery {
+    padding: 40px;
+    text-align: center;
+}
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 10px;
+}
+.gallery-grid img {
+    width: 100%;
+    border-radius: 5px;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+.gallery-grid img:hover {
+    transform: scale(1.05);
+}
+
+/* Lightbox */
+.lightbox {
+    display: none;
+    position: fixed;
+    z-index: 999;
+    padding: 40px;
+    background: rgba(0,0,0,0.9);
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    align-items: center;
+    justify-content: center;
+}
+.lightbox img {
+    max-width: 90%;
+    max-height: 80%;
+}
+.lightbox:target {
+    display: flex;
+}
+.close {
+    position: absolute;
+    top: 20px; right: 30px;
+    width: 30px; height: 30px;
+    text-decoration: none;
+    background: #fff;
+}
+
+/* Menu */
+.menu {
+    padding: 40px;
+    background-color: #fff;
+}
+.menu-section {
+    margin-bottom: 30px;
+}
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 15px;
+}
+.menu-card {
+    background-color: #F5EEC8;
+    padding: 15px;
+    border-radius: 5px;
+    transition: transform 0.3s ease;
+}
+.menu-card:hover {
+    transform: scale(1.03);
+}
+
+/* Contact */
+.contact {
+    padding: 40px;
+    text-align: center;
+}
+.contact-details {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: transform 0.3s ease;
+}
+.contact-item img {
+    width: 30px;
+    height: 30px;
+}
+.contact-item:hover {
+    transform: scale(1.05);
+}
+
+/* Footer */
+footer {
+    background-color: #294B29;
+    color: #F5EEC8;
+    text-align: center;
+    padding: 15px;
+}
